@@ -1,0 +1,27 @@
+DeskLine v0.4.6 — 完整整合源码（无需下载旧版补丁）
+
+这次新增普通便签的富文本功能：
+  1. 新建 / 编辑便签，选中一段文字后可调整字号（10–36）。
+  2. 点击 B 或按 Ctrl+B 加粗/取消加粗。
+  3. 点击彩色圆点更换文字颜色，点击 ⋯ 可自定义文字颜色。
+  4. Ctrl+A 全选后可统一改变整张便签的文字格式。
+  5. 纸张颜色、滚动条、多事项待办、工具条移动隐藏、截图去重、程序图标等全部保留。
+  6. 富文本信息随 cards.json 本地保存；旧版便签自动兼容。
+
+请先退出旧版程序并备份：%LOCALAPPDATA%\DeskLine
+解压到 E:\DeskLine_v0.4.6，PowerShell 运行：
+    cd E:\DeskLine_v0.4.6\DeskLine
+    dotnet restore
+    dotnet build
+    dotnet run
+
+也可双击源码目录的 BuildAndRun.cmd。
+以后启动可双击 bin\Debug\net8.0-windows\DeskLine.exe。
+
+快捷键：Ctrl+Alt+T 显示/隐藏晾衣绳；Ctrl+Alt+B 工具条；
+Ctrl+Alt+N 新建便签；便签编辑器 Ctrl+Enter 保存。
+
+数据目录保持不变：%LOCALAPPDATA%\DeskLine
+系统托盘右键管理剪贴板监听、撤销、去重、数据和退出。
+
+本代码还未经过 Windows 11 / WPF 实机编译验证，若出现报错请保留完整输出。

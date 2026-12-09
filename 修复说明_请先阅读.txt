@@ -1,0 +1,14 @@
+DeskLine v0.4.6.1 — 编译错误修复版
+
+修复 NoteDialog.cs 里的三个 Path 命名空间歧义、一个 Thickness 参数错误、一个潜在空引用警告。
+
+安装新版本：将完整源码包解压到 E:\DeskLine_v0.4.6.1，进入 DeskLine 子目录运行：
+ dotnet restore
+ dotnet build
+ dotnet run --no-build
+
+更新已有 v0.4.6：备份 NoteDialog.cs，将单文件补丁中 NoteDialog.cs 覆盖到原项目目录并运行 dotnet build。
+
+本修复没有改变数据格式和存储路径（%LOCALAPPDATA%\DeskLine），升级前仍建议备份数据。
+
+当前环境没有 Windows WPF 编译器，已完成源文件针对性静态检查和 ZIP 校验；实际编译请在 Windows 11 执行。
